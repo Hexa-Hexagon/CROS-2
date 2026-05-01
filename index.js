@@ -18,3 +18,20 @@ alert(isEmpty(schedule));
 schedule["8:30"] = "Up";
 
 alert(isEmpty(schedule));
+
+// TASK 3
+let salaries = {
+    Jarik: 1000,
+    Anna: 1600,
+    Miko: 1300
+}
+
+const salariesSum = (s) => {
+    let sum = 0;
+    for (let key in s) {
+        sum += s[key];
+    }
+    return sum;
+}
+
+sum = salariesSum(salaries);

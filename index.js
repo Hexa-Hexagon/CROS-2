@@ -35,3 +35,12 @@ const salariesSum = (s) => {
 }
 
 sum = salariesSum(salaries);
+
+
+// TASK 4
+const multiplyNumeric = (obj) => {
+    for (let key in obj) {
+        if (isFinite(obj[key]))
+            obj[key] *= 2;
+    }
+}
